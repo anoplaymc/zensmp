@@ -24,7 +24,7 @@
     .hero{text-align:center;padding:92px 0 42px}
     h1{font-size:clamp(2.5rem,8vw,5.2rem);line-height:1.06;letter-spacing:-.045em;margin:0 0 14px}
     .hero p{max-width:560px;margin:0 auto;color:var(--muted);font-size:1.08rem}
-    .server{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin:0 auto 48px;padding:18px 22px;max-width:520px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#171717,#0e0e0e)}
+    .server{display:flex;align-items:center;justify-content:flex-start;gap:12px;flex-wrap:wrap;width:fit-content;max-width:100%;margin:0 auto 48px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#171717,#0e0e0e)}
     .server-info{text-align:left}.server-label{display:block;color:var(--muted);font-size:.78rem}.server-ip{font-weight:700;letter-spacing:.03em}
     .copy-ip{border:0;border-radius:8px;padding:10px 16px;background:#eee;color:#090909;font:700 .9rem "Balsamiq Sans",sans-serif;cursor:pointer}.copy-ip:hover{background:#fff}
     .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:28px 0 18px}
@@ -51,7 +51,7 @@
     footer a{color:#aaa}footer a:hover{color:#fff}
     .reveal{opacity:0;transform:translateY(15px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
     @media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:72px 0 35px}}
-    @media(max-width:540px){.wrap{width:min(100% - 28px,1050px)}header{height:65px}nav{gap:14px;font-size:.85rem}.brand{font-size:1rem}.hero{padding:60px 0 30px}.grid,.plus-grid{grid-template-columns:1fr}.card{min-height:190px}.section-head{align-items:start;flex-direction:column;gap:3px}.discord{align-items:flex-start;flex-direction:column;margin:48px 0 28px;padding:23px}.discord-link{width:100%;justify-content:center}footer{flex-direction:column;gap:5px}.server{margin-bottom:38px}.server-info{text-align:center}}
+    @media(max-width:540px){.wrap{width:min(100% - 28px,1050px)}header{height:65px}nav{gap:14px;font-size:.85rem}.brand{font-size:1rem}.hero{padding:60px 0 30px}.grid,.plus-grid{grid-template-columns:1fr}.card{min-height:190px}.section-head{align-items:start;flex-direction:column;gap:3px}.discord{align-items:flex-start;flex-direction:column;margin:48px 0 28px;padding:23px}.discord-link{width:100%;justify-content:center}footer{flex-direction:column;gap:5px}.server{margin-bottom:38px}.server-info{text-align:left}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
