@@ -27,6 +27,11 @@
     .server{display:flex;align-items:center;justify-content:flex-start;gap:12px;flex-wrap:wrap;width:fit-content;max-width:100%;margin:0 auto 48px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(145deg,#171717,#0e0e0e)}
     .server-info{text-align:left}.server-label{display:block;color:var(--muted);font-size:.78rem}.server-ip{font-weight:700;letter-spacing:.03em}
     .copy-ip{border:0;border-radius:8px;padding:10px 16px;background:#eee;color:#090909;font:700 .9rem "Balsamiq Sans",sans-serif;cursor:pointer}.copy-ip:hover{background:#fff}
+    .giveaway{position:relative;overflow:hidden;width:min(100%,520px);margin:-30px auto 48px;padding:20px 22px;border:1px solid #343434;border-radius:12px;background:radial-gradient(ellipse at 100% 0,#ffffff12,transparent 55%),linear-gradient(145deg,#171717,#0e0e0e);text-align:center}
+    .giveaway-label{display:inline-block;margin-bottom:8px;padding:4px 11px;border:1px solid #444;border-radius:99px;color:#eee;font-size:.76rem;font-weight:700;letter-spacing:.08em}
+    .giveaway p{margin:0 auto 16px;color:var(--muted);font-size:.92rem;max-width:440px}
+    .giveaway-link{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:10px 17px;border-radius:8px;background:#eee;color:#090909;font-weight:700;transition:background .2s,transform .2s}
+    .giveaway-link:hover{background:#fff;transform:translateY(-2px)}
     .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin:28px 0 18px}
     h2{font-size:1.55rem;margin:0}.section-head p{margin:0;color:var(--muted);font-size:.9rem}
     .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -51,7 +56,7 @@
     footer a{color:#aaa}footer a:hover{color:#fff}
     .reveal{opacity:0;transform:translateY(15px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
     @media(max-width:760px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:72px 0 35px}}
-    @media(max-width:540px){.wrap{width:min(100% - 28px,1050px)}header{height:65px}nav{gap:14px;font-size:.85rem}.brand{font-size:1rem}.hero{padding:60px 0 30px}.grid,.plus-grid{grid-template-columns:1fr}.card{min-height:190px}.section-head{align-items:start;flex-direction:column;gap:3px}.discord{align-items:flex-start;flex-direction:column;margin:48px 0 28px;padding:23px}.discord-link{width:100%;justify-content:center}footer{flex-direction:column;gap:5px}.server{margin-bottom:38px}.server-info{text-align:left}}
+    @media(max-width:540px){.wrap{width:min(100% - 28px,1050px)}header{height:65px}nav{gap:14px;font-size:.85rem}.brand{font-size:1rem}.hero{padding:60px 0 30px}.grid,.plus-grid{grid-template-columns:1fr}.card{min-height:190px}.section-head{align-items:start;flex-direction:column;gap:3px}.discord{align-items:flex-start;flex-direction:column;margin:48px 0 28px;padding:23px}.discord-link{width:100%;justify-content:center}footer{flex-direction:column;gap:5px}.server{margin-bottom:38px}.giveaway{margin-top:-20px;margin-bottom:38px}.server-info{text-align:left}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
@@ -70,6 +75,11 @@
       <section class="server reveal" aria-label="Адрес сервера">
         <div class="server-info"><span class="server-label">IP-АДРЕС СЕРВЕРА</span><span class="server-ip" id="serverIp">zensmp.mc-join.pro</span></div>
         <button class="copy-ip" id="copyIp" type="button">Скопировать IP</button>
+      </section>
+      <section class="giveaway reveal" aria-label="Розыгрыш в Discord">
+        <div class="giveaway-label">РОЗЫГРЫШ ПЛЮШЕК</div>
+        <p>Разыгрываеммм ZenSMP Plus, kit antigrief, повышение ранга и удаленный Kit PVP в нашем дискорде!</p>
+        <a class="giveaway-link" href="https://discord.gg/neyDsubWkg" target="_blank" rel="noopener noreferrer">Участвовать в Discord <span>↗</span></a>
       </section>
       <section id="ranks" class="reveal">
         <div class="section-head"><h2>Привилегии</h2><p>Выбери подходящий ранг</p></div>
