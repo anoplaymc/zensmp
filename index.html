@@ -37,7 +37,8 @@
     .rank{font-size:1.28rem;font-weight:700;letter-spacing:.03em}
     .tag{font-size:.68rem;color:#aaa;border:1px solid #333;border-radius:99px;padding:3px 8px;text-transform:uppercase;letter-spacing:.07em}
     .card p{margin:12px 0 12px;color:var(--muted);font-size:.92rem}
-    .price{position:relative;margin:0 0 16px;font-size:1.25rem;font-weight:700;letter-spacing:.01em;color:var(--text)}
+    .price{position:relative;margin:0 0 12px;display:flex;align-items:center;justify-content:center;gap:9px;font-size:.88rem;color:var(--muted)}
+    .price-old{text-decoration:line-through;color:#777}.discount{color:#aaa;font-size:.78rem;font-weight:700}
     .buy{position:relative;display:flex;align-items:center;justify-content:center;gap:9px;margin-top:auto;padding:11px 15px;border-radius:8px;background:#eee;color:#090909;font-weight:700;transition:background .2s,transform .2s}
     .buy:hover{background:#fff;transform:translateY(-1px)}
     .buy span{font-size:1.05rem}
@@ -75,16 +76,16 @@
       <section id="ranks" class="reveal">
         <div class="section-head"><h2>Привилегии</h2><p>Выбери подходящий ранг</p></div>
         <div class="grid">
-          <article class="card"><div class="card-top"><div class="rank">ᴘʀᴇᴍɪᴜᴍ</div><span class="tag">Ранг</span></div><p>Привилегия Premium для комфортной игры на сервере.</p><div class="price">36 ₽</div><a class="buy" href="https://funpay.com/lots/offer?id=85746087" target="_blank" rel="noopener noreferrer">Приобрести <span>↗</span></a></article>
-          <article class="card"><div class="card-top"><div class="rank">ᴠɪᴘ</div><span class="tag">Ранг</span></div><p>Получи статус VIP и дополнительные возможности.</p><div class="price">122 ₽</div><a class="buy" href="https://funpay.com/lots/offer?id=85746266" target="_blank" rel="noopener noreferrer">Приобрести <span>↗</span></a></article>
-          <article class="card"><div class="card-top"><div class="rank">ᴀɴᴛɪɢʀɪᴇꜰ</div><span class="tag">Ранг</span></div><p>Особая привилегия AntiGrief для защиты игрового опыта.</p><div class="price">612 ₽</div><a class="buy" href="https://funpay.com/lots/offer?id=85747227" target="_blank" rel="noopener noreferrer">Приобрести <span>↗</span></a></article>
+          <article class="card"><div class="card-top"><div class="rank">ᴘʀᴇᴍɪᴜᴍ</div><span class="tag">Ранг</span></div><p>Привилегия Premium для комфортной игры на сервере.</p><a class="buy" href="https://funpay.com/lots/offer?id=85746087" target="_blank" rel="noopener noreferrer">36 ₽ <span>↗</span></a></article>
+          <article class="card"><div class="card-top"><div class="rank">ᴠɪᴘ</div><span class="tag">Ранг</span></div><p>Получи статус VIP и дополнительные возможности.</p><a class="buy" href="https://funpay.com/lots/offer?id=85746266" target="_blank" rel="noopener noreferrer">122 ₽ <span>↗</span></a></article>
+          <article class="card"><div class="card-top"><div class="rank">ᴀɴᴛɪɢʀɪᴇꜰ</div><span class="tag">Ранг</span></div><p>Особая привилегия AntiGrief для защиты игрового опыта.</p><a class="buy" href="https://funpay.com/lots/offer?id=85747227" target="_blank" rel="noopener noreferrer">612 ₽ <span>↗</span></a></article>
         </div>
       </section>
       <section id="plus" class="reveal" style="margin-top:48px">
         <div class="section-head"><h2>ᴢᴇɴѕᴍᴘ ᴘʟᴜѕ</h2><p>Подписка с выбором срока</p></div>
         <div class="plus-grid">
-          <article class="card"><div class="card-top"><div class="rank">ᴢᴇɴѕᴍᴘ ᴘʟᴜѕ</div><span class="tag">1 месяц</span></div><p>Подписка на один месяц.</p><div class="price">303 ₽</div><a class="buy" href="https://funpay.com/lots/offer?id=85747503" target="_blank" rel="noopener noreferrer">Оформить на месяц <span>↗</span></a></article>
-          <article class="card"><div class="card-top"><div class="rank">ᴢᴇɴѕᴍᴘ ᴘʟᴜѕ</div><span class="tag">Навсегда</span></div><p>Бессрочный доступ к подписке Plus.</p><div class="price">1 172 ₽</div><a class="buy" href="https://funpay.com/lots/offer?id=85747716" target="_blank" rel="noopener noreferrer">Оформить навсегда <span>↗</span></a></article>
+          <article class="card"><div class="card-top"><div class="rank">ᴢᴇɴѕᴍᴘ ᴘʟᴜѕ</div><span class="tag">1 месяц</span></div><p>Подписка на один месяц.</p><div class="price"><span class="price-old">612 ₽</span><span class="discount">−50%</span></div><a class="buy" href="https://funpay.com/lots/offer?id=85747503" target="_blank" rel="noopener noreferrer">303 ₽ <span>↗</span></a></article>
+          <article class="card"><div class="card-top"><div class="rank">ᴢᴇɴѕᴍᴘ ᴘʟᴜѕ</div><span class="tag">Навсегда</span></div><p>Бессрочный доступ к подписке Plus.</p><div class="price"><span class="price-old">2 345 ₽</span><span class="discount">−50%</span></div><a class="buy" href="https://funpay.com/lots/offer?id=85747716" target="_blank" rel="noopener noreferrer">1 172 ₽ <span>↗</span></a></article>
         </div>
       </section>
       <section id="discord" class="discord reveal">
